@@ -1,9 +1,9 @@
 import os
 
 SENTENCE = (
-    "I did see you waving, but I was saving my one good brake squeal for "
-    "the school crossing, and a stop with no witnesses simply wasn't "
-    "worth the noise."
+    "I did see you waving, but I was saving my one dramatic brake squeal "
+    "for the school crossing, and your empty stop had no witnesses to "
+    "appreciate it."
 )
 
 def main() -> None:
